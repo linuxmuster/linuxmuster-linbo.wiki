@@ -1,6 +1,6 @@
 Die hostspezifischen Konfigurationsmöglichkeiten sind ab [linuxmuster-linbo 2.3.26](https://github.com/linuxmuster/linuxmuster-linbo/tree/2.3.26) verfügbar.
 
-# Host spezifische DHCP-Optionen
+# Hostspezifische DHCP-Optionen
 
 ## Konfiguration
 
@@ -34,7 +34,7 @@ Für Legacy-BIOS-Hardware (nicht UEFI) mit Problemen beim Netzwerkboot kann ein 
 
 im achten Feld der Hostzeile erledigt das beim Workstationsimport.
 
-## Abweichungen bei linuxmuster.net 7
+## Abweichungen in linuxmuster.net 7
 
 - Die Standard-Workstationsdatei befindet sich unter _/etc/linuxmuster/sophomorix/default-school/devices.csv_.  
 
@@ -44,3 +44,16 @@ im achten Feld der Hostzeile erledigt das beim Workstationsimport.
 - Der Befehl zum Workstationsimport lautet ``linuxmuster-import-devices.py``.  
 
 - Die entsprechende DHCP-Konfigurationsdatei ist _/etc/dhcp/devices.conf_.  
+
+# Hostspezifische PXE-Konfiguration
+
+Unter _/var/linbo/boot/grub/hostcfg_ werden beim Workstationsimport Per-Host-Links zur jeweiligen Gruppenkonfigurationsdatei angelegt:  
+
+``r100-pc01.cfg -> ../xenial916.cfg``  
+``r100-pc02.cfg -> ../xenial916.cfg``  
+``r100-pc03.cfg -> ../win7.cfg``  
+``r100-pc04.cfg -> ../win7.cfg``  
+
+Das ermöglicht Clients, die beim Netzwerkboot die DHCP-Option _extensions-path_ nicht auswerten können (z. Bsp. Xen-Clients), trotzdem ihre Gruppenkonfiguration anhand ihres Hostnamens herunterzuladen.
+
+Eine weitere Möglichkeit der hostspezifischen Konfiguration bietet sich, indem statt des Links eine angepasste Datei <hostname>.cfg abgelegt wird. Diese Datei wird dann beim Workstationsimport nicht verändert.
