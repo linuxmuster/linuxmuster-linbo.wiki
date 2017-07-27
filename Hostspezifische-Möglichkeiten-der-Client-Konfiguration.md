@@ -66,7 +66,7 @@ Die hostspezifischen Konfigurationsdateien liegen unter _/srv/linbo/boot/grub/ho
 
 # Hostspezifische PXE-Bootimages
 
-Dies ist eine weitere Möglichkeit Hardware, die beim Netzwerkboot mit Grub scheitert, in den Griff zu bekommen. Hostspezifische Bootimages enthalten eine spezielle Konfigurationsdatei, die alle relevanten Netzwerkparameter (Interfacename, eigene IP, Server-IP, MAC-Adresse etc.) zur Verfügung stellt, wenn der grubeigene Treiber die Netzwerkhardware nicht entsprechend initialisieren konnte.  
+Dies ist eine weitere Möglichkeit Hardware, die beim Netzwerkboot mit Grub scheitert, in den Griff zu bekommen. Hostspezifische Bootimages enthalten eine spezielle Konfigurationsdatei, die alle relevanten Netzwerkparameter (Interfacename, eigene IP, Server-IP, MAC-Adresse etc.) zur Verfügung stellt, wenn der grubeigene Treiber die Netzwerkhardware per DHCP nicht entsprechend initialisieren konnte.
 
 ## Erzeugung
 
@@ -76,4 +76,35 @@ Die Erzeugung eines hostspezifischen Bootimages erfolgt mit dem Skript
 Option          | Bedeutung
 ----------------|------------------------------------------------------------------------------------------------
 ``-n<hostname>`` | übergibt den Hostnamen
-``-s``            | Trägt die notwendigen DHCP-Optionen in die Workstationsdatei und in die DHCP-Konfiguration ein.
+``-s``           | Trägt die notwendigen DHCP-Optionen in die Workstationsdatei und in die DHCP-Konfiguration ein.
+
+Beispiel:  
+``# /usr/share/linuxmuster-linbo/mkgrubhostimg.sh -n r100-pc01 -s``  
+
+Der Befehl erstellt unter  
+``/var/linbo/boot/grub/hostcfg/r100-pc01.img``  
+die Imagedatei, trägt  
+ ``filename "boot/grub/hostcfg/r100-pc01.img"``  
+ in  
+ ``/etc/linuxmuster/workstations``  
+ und  
+ ``/etc/dhcp/dhcpd.conf.linuxmuster``  
+ ein und startet den DHCP-Dienst neu.
+
+Lässt man die Option ``-s`` weg, wird nur die Imagedatei erstellt. Das Skript ermittelt aus der startconf-Datei der Hostgruppe den Systemtype (_bios_ oder _efi_) und erstellt entsprechende Images.  
+
+Hinweis:
+-  Erstellt man zum Beispiel unter KVM virtuelle UEFI-Clients, können diese nur mit einem hostspezifischen Image übers Netzwerk booten.
+
+## Abweichungen in linuxmuster.net 7
+
+Der Skriptpfad weicht hier ab:  
+``/usr/share/linuxmuster/linbo/mkgrubhostimg.py``  
+
+ Außerdem gibt es zusätzlich noch die Langoptionen:  
+``-h, --help``  
+``-n <hostname>, --name=<hostname>``  
+``-s, --setfilename``  
+
+Der Pfad zur Workstationsdatei kann auch noch angegeben werden (optional, nur sinnvoll in Mehrschulumgebungen, Standard ist _/etc/linuxmuster/sophomorix/default-school/devices.csv_):  
+``-w <file>, --workstations=<file>``  
