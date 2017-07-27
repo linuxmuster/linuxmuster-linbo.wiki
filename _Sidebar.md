@@ -2,3 +2,4 @@
 # [Hostspezifische Client-Konfiguration](Hostspezifische-Client-Konfiguration)
 - [DHCP-Optionen](Hostspezifische-Client-Konfiguration#dhcp-optionen)
   - [Konfiguration](Hostspezifische-Client-Konfiguration#konfiguration)
+  - [Alternative PXE-Bootimages für BIOS-Clients](Hostspezifische-Client-Konfiguration#alternative-pxe-bootimages-für-bios-clients)
