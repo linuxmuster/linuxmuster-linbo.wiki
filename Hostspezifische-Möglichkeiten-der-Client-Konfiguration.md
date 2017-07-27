@@ -71,7 +71,8 @@ Dies ist eine weitere Möglichkeit Hardware, die beim Netzwerkboot mit Grub sche
 ## Erzeugung
 
 Die Erzeugung eines hostspezifischen Bootimages erfolgt mit dem Skript  
-``/usr/share/linuxmuster-linbo/mkgrubhostimg.sh``, das folgende Optionen bietet:  
+``/usr/share/linuxmuster-linbo/mkgrubhostimg.sh``, das folgende Optionen bietet:
+
 Option        | Bedeutung
 --------------|------------------------------------------------------------------------------------------------
 -n [hostname] | übergibt den Hostnamen
