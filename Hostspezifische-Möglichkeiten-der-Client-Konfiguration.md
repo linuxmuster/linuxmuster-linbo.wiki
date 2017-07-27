@@ -75,5 +75,5 @@ Die Erzeugung eines hostspezifischen Bootimages erfolgt mit dem Skript
 
 Option        | Bedeutung
 --------------|------------------------------------------------------------------------------------------------
--n [hostname] | übergibt den Hostnamen
--s            | Trägt die notwendigen DHCP-Optionen in die Workstationsdatei und in die DHCP-Konfiguration ein.
+``-n [hostname]`` | übergibt den Hostnamen
+``-s``            | Trägt die notwendigen DHCP-Optionen in die Workstationsdatei und in die DHCP-Konfiguration ein.
