@@ -47,7 +47,7 @@ im achten Feld der Hostzeile erledigt das beim Workstationsimport.
 
 - Die entsprechende DHCP-Konfigurationsdatei ist _/etc/dhcp/devices.conf_.  
 
-# Hostspezifische PXE-Konfiguration
+# PXE-Konfiguration
 
 Unter _/var/linbo/boot/grub/hostcfg_ wird beim Workstationsimport für jeden Host ein Link zur jeweiligen Gruppenkonfigurationsdatei angelegt:  
 
@@ -64,7 +64,7 @@ Eine weitere Möglichkeit der hostspezifischen Konfiguration bietet sich, indem 
 
 Die hostspezifischen Konfigurationsdateien liegen unter _/srv/linbo/boot/grub/hostcfg_.
 
-# Hostspezifische PXE-Bootimages
+# PXE-Bootimages
 
 Dies ist eine weitere Möglichkeit Hardware, die beim Netzwerkboot mit Grub scheitert, in den Griff zu bekommen. Hostspezifische Bootimages enthalten eine spezielle Konfigurationsdatei, die alle relevanten Netzwerkparameter (Interfacename, eigene IP, Server-IP, MAC-Adresse etc.) zur Verfügung stellt, wenn der grubeigene Treiber die Netzwerkhardware per DHCP nicht entsprechend initialisieren konnte.
 
