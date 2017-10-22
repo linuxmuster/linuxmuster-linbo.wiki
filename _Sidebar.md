@@ -11,4 +11,4 @@
   - [Abweichungen in linuxmuster.net 7](Hostspezifische-Client-Konfiguration#abweichungen-in-linuxmuster.net-7-2)
 # [Partitionslabel](Partitionslabel)
 - [Definition](Partitionslabel#definition-von-partitionslabeln-in-der-start.conf-datei)
-- [Anwendung](anwenden-von-partitionslabeln)
+- [Anwendung](Partitionslabel#anwenden-von-partitionslabeln)
