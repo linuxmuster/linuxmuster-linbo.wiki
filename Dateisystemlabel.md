@@ -48,4 +48,4 @@ So überprüfen Sie, ob auf einem Client Dateisystemlabel gesetzt sind:
 ![fdisk](fdisk.png)
 - Lassen Sie sich mit _blkid_ die Dateisysteminformationen ausgeben:  
 ![blkid](blkid.png)
-Falls Label gesetzt sind, werden sie mit zum Beispiel als `LABEL="win7"` ausgegeben.
+Falls Label gesetzt sind, werden sie zum Beispiel als `LABEL="win7"` ausgegeben.
