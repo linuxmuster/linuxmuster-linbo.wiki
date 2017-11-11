@@ -9,6 +9,8 @@
 - [PXE-Bootimages](Hostspezifische-Client-Konfiguration#pxe-bootimages)
   - [Erzeugung](Hostspezifische-Client-Konfiguration#erzeugung)
   - [Abweichungen in linuxmuster.net 7](Hostspezifische-Client-Konfiguration#abweichungen-in-linuxmuster.net-7-2)
-# [Partitionslabel](Partitionslabel)
-- [Definition](Partitionslabel#definition-von-partitionslabeln-in-der-start.conf-datei)
-- [Anwendung](Partitionslabel#anwenden-von-partitionslabeln)
+
+# [Dateisystemlabel](Dateisystemlabel)
+- [Definition von Dateisystemlabeln](Dateisystemlabel#definition-von-dateisystemlabeln)
+- [Nachträgliches Anwenden von Dateisystemlabeln](Dateisystemlabel#nachträgliches-anwenden-von-dateisystemlabeln)
+- [Überprüfen der Dateisystemlabel](Dateisystemlabel#überprüfen-der-dateisystemlabel)
