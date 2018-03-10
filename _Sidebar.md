@@ -17,3 +17,5 @@
 
 # [Kernelparameter](Kernelparameter)
 - [forcegrub](Kernelparameter#forcegrub)
+- [quiet](Kernelparameter#quiet)
+- [splash](Kernelparameter#splash)
