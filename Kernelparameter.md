@@ -1,6 +1,6 @@
 # LINBO-Kernelparameter
 werden in die start.conf-Datei der Rechnergruppe eingetragen:  
-`KernelOptions = quiet splash`
+`KernelOptions = quiet splash`  
 Der Workstationsimport trägt die Parameter in die PXE-Boot-Konfiguration der Rechnergruppe ein.
 
 ## forcegrub
