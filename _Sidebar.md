@@ -14,3 +14,6 @@
 - [Definition von Dateisystemlabeln](Dateisystemlabel#definition-von-dateisystemlabeln)
 - [Nachträgliches Anwenden von Dateisystemlabeln](Dateisystemlabel#nachträgliches-anwenden-von-dateisystemlabeln)
 - [Überprüfen der Dateisystemlabel](Dateisystemlabel#überprüfen-der-dateisystemlabel)
+
+# [Kernelparameter](Kernelparameter)
+- [forcegrub](Kernelparameter#forcegrub)
