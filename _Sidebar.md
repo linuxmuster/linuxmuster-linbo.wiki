@@ -21,4 +21,4 @@
 - [splash](Kernelparameter#splash)
 
 # [Sonstiges](Sonstiges)
-- [Handling der Maschinenpasswörter](Handling der Maschinenpasswörter)
+- [Handling der Maschinenpasswörter](Maschinenpasswörter#handling-der-maschinenpasswörter)
