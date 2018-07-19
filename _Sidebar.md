@@ -19,3 +19,6 @@
 - [forcegrub](Kernelparameter#forcegrub)
 - [quiet](Kernelparameter#quiet)
 - [splash](Kernelparameter#splash)
+
+# [Sonstiges](Sonstiges)
+- [Handling der Maschinenpasswörter](Handling der Maschinenpasswörter)
