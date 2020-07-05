@@ -1,3 +1,5 @@
+# Synchronisation des Linuxclients
+
 Sobald ein Linuxclient synchronisiert wird, werden folgende Änderungen im Linuxclient vorgenommen
 
 - es wird "update-grub" in einer chroot-Umgebung innerhalb des Linuxclients vorgenommen
