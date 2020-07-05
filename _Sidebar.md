@@ -20,5 +20,8 @@
 - [quiet](Kernelparameter#quiet)
 - [splash](Kernelparameter#splash)
 
+# [Synchronisation](Synchronisation)
+- [Synchronisation des Linuxclients](Synchronisation#Synchronisation-des-Linuxclients)
+
 # [Sonstiges](Sonstiges)
 - [Handling der Maschinenpasswörter](Sonstiges#handling-der-maschinenpasswörter)
