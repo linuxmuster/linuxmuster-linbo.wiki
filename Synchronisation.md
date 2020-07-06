@@ -11,7 +11,7 @@ Sobald ein Linuxclient synchronisiert wird, werden folgende Änderungen im Linux
 - die Bootparameter und der Bootvorgang wird konfiguriert
 - es werden die Labels aller Partitionen korrigiert
 
-# Postsync-Mechanismus
+# Laufzeitumgebung des Postsync-Mechanismus
 
 für den postsync sind folgende Variablen definiert (beispielhafte Werte)
 ```
